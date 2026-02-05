@@ -1,0 +1,4 @@
+IdFactura,IdCliente,FechaFactura,TotalFactura
+1,1,2025-01-15,46200
+2,2,2025-01-16,1200
+3,3,2025-01-17,2500
